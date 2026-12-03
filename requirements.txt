@@ -1,0 +1,13 @@
+
+fastapi
+uvicorn[standard]
+pydantic
+sqlalchemy
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+google-genai
+python-dotenv
+pypdf
+sentence-transformers
+numpy
